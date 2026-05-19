@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("T800.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a9606818f9036a1509a12dabde5a4072640270fd")]
 [assembly: System.Reflection.AssemblyProductAttribute("T800.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("T800.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
