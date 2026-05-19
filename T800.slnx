@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="T800.Core/T800.Core.csproj" />
+  <Project Path="T800.Web/T800.Web.csproj" />
+  <Project Path="T800/T800.csproj" />
+</Solution>
